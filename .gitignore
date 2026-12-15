@@ -41,3 +41,7 @@ next-env.d.ts
 /.wrangler/
 /outputs/
 /work/
+
+# 生徒の氏名を含むため管理対象外
+チーム分け_順位付け/*.csv
+sample集/
